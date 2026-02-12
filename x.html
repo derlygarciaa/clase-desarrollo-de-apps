@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <P id="texto-cambiante">Hello, World!</P>
+  <button onclick="cambiar()">Click Me</button>
+  <br><br>
+  <label for="">NUM 1</label><input type="text" id="num1">
+  <br><br>
+  <label for="">NUM 2</label><input type="text" id="num2">
+  <br><br>
+  <p>Resultado: <span id="resultado"></span></p>
+  <br>
+  <button onclick="sumar()">SUMAR</button>
+</body>
+
+<script>
+  function cambiar() {
+    const g = document.getElementById("texto-cambiante");
+    g.textContent = "no lo se";
+    g.style.color = "blue";
+  };
+
+  function sumar() {
+    const suma = parseInt(document.getElementById("num1").value);
+    const suma1 = parseInt(document.getElementById("num2").value);
+    const resultado = suma + suma1;
+    document.getElementById("resultado").textContent = resultado;
+    console.log("El resultado es: " + resultado);
+  }
+
+</script>
+
+</html>

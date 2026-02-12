@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>TO DO - DERLY GARCIA</h1>
+  <label for="">TAREA</label><input type="text" id="tarea">
+  <button onclick="agregartarea()">AGREGAR</button>
+  <ol id="listatareas"></ol>
+</body>
+
+<script>
+  function agregartarea() {
+    const inputtarea = document.getElementById("tarea").value;
+    const listatarea = document.getElementById("listatareas");
+
+    const nuevatarea = document.createElement("li");
+    const textotarea = document.createTextNode(inputtarea);
+    nuevatarea.appendChild(textotarea); //agrega el texto dentro del elemento li
+    listatarea.appendChild(nuevatarea); //agrega todo el li dentro del ol
+  }
+</script>
+
+</html>
