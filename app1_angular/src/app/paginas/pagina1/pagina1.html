@@ -1,0 +1,17 @@
+<h2>Clase 2 desarrollo apps</h2>
+<button type="button" (click)="cambiarnombre()">Cambiar</button>
+<p>Hola {{nombre}}</p>
+<input type="text" [(ngModel)]="nombre">
+
+
+<h2>TO DO ANGULAR - DERLY GARCIA</h2>
+
+<label for="">TAREA</label>
+
+<input type="text" [(ngModel)]="nuevatarea">
+
+<button type="button" (click)="agregartarea()">AGREGAR</button>
+
+<ol>
+  <li *ngFor="let tarea of listatarea">{{tarea}}</li>
+</ol>
